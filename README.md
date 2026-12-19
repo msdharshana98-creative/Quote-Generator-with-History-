@@ -68,10 +68,6 @@ Database
 
 SQLite is used to store the quote text, author name, and fetched date and time.
 
-Screenshot
-
-The screenshot of the working application will be added here.
-
 Expected Output
 
 The application displays a random inspirational quote with its author. Every generated quote is stored in the database and displayed in the quote history table.
